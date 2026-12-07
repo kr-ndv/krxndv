@@ -5,18 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e9ddc8">
   <meta name="description" content="Krish's personal corner of the internet — writing, small discoveries, unfinished thoughts and things worth keeping.">
-  <title>Krish Namdeo — A little corner of the internet</title>
+  <title>Krish Namdeo — A notebook from my corner of India</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="paper-grain" aria-hidden="true"></div>
+  
   <header class="site-header">
     <a class="wordmark" href="#home" aria-label="Krish Namdeo, home">kn<span>.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
@@ -36,52 +34,48 @@
       <div class="hero-copy">
         <p class="eyebrow reveal-up"><span class="eyebrow-line"></span> A little corner of the internet</p>
         <h1 class="hero-title reveal-up">A place for<br><em>thoughts</em> to wander<span class="title-period">.</span></h1>
-        <p class="hero-intro reveal-up">I'm Krish — collecting ideas, writing things down, following curiosities and figuring it out as I go.</p>
+        <p class="hero-intro reveal-up">I'm Krish. I keep notes on what I learn, what I notice, and the things I can't stop wondering about.</p>
         <div class="hero-actions reveal-up">
           <a class="button button-dark" href="#journal">Read my journal <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#about">A little about me <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <div class="hero-art reveal-art" aria-label="Original illustration inspired by a carved Indian haveli arch">
-        <div class="arch-frame">
-          <div class="arch-inner">
-            <svg class="arch-illustration" viewBox="0 0 440 560" role="img" aria-labelledby="arch-title">
-              <title id="arch-title">A sunlit courtyard framed by an ornate Indian arch</title>
-              <defs>
-                <clipPath id="archClip"><path d="M48 520V220C48 112 120 34 220 34s172 78 172 186v300z"/></clipPath>
-                <pattern id="tinyDots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#9b6348" opacity=".48"/></pattern>
-              </defs>
-              <g clip-path="url(#archClip)">
-                <rect width="440" height="560" fill="#b96f4c"/>
-                <rect y="300" width="440" height="260" fill="#d4a477"/>
-                <circle cx="300" cy="155" r="66" fill="#e8c994"/>
-                <path d="M0 410Q105 360 220 410T440 410V560H0Z" fill="#a95e43"/>
-                <path d="M0 445L220 385l220 60v115H0Z" fill="#c9875d"/>
-                <path d="M110 560V370q0-96 110-96t110 96v190" fill="none" stroke="#f0d7ac" stroke-width="7" opacity=".8"/>
-                <path d="M145 560V392q0-68 75-68t75 68v168" fill="#e4c49a"/>
-                <path d="M170 560V405q0-48 50-48t50 48v155" fill="#7d4738"/>
-                <path d="M190 560V420q0-29 30-29t30 29v140" fill="#d8a876"/>
-                <path d="M25 560V370q0-70 70-70t70 70v190M275 560V370q0-70 70-70t70 70v190" fill="none" stroke="#f0d7ac" stroke-width="5" opacity=".75"/>
-                <path d="M0 500q70-28 140 0t140 0t160 0" fill="none" stroke="#7e4d3a" stroke-width="2" opacity=".4"/>
-                <rect width="440" height="560" fill="url(#tinyDots)"/>
-                <g fill="none" stroke="#6c4937" stroke-width="3" opacity=".7">
-                  <path d="M52 490q35-32 70 0t70 0t70 0t70 0t70 0"/>
-                  <path d="M75 520q30-25 60 0t60 0t60 0t60 0t60 0"/>
-                  <path d="M220 38v44m-22-22h44M198 60l22-22 22 22-22 22z"/>
-                </g>
-              </g>
-              <path d="M26 534V218C26 93 106 12 220 12s194 81 194 206v316" fill="none" stroke="#784b38" stroke-width="3"/>
-              <path d="M40 534V220C40 103 115 26 220 26s180 77 180 194v314" fill="none" stroke="#f1d7ad" stroke-width="2"/>
-              <path d="M12 534V218C12 85 98 0 220 0s208 85 208 218v316" fill="none" stroke="#a66a49" stroke-width="7"/>
-              <g fill="#f1d7ad" stroke="#784b38" stroke-width="1.5">
-                <circle cx="220" cy="13" r="6"/><circle cx="29" cy="218" r="5"/><circle cx="411" cy="218" r="5"/>
-                <path d="M220 4l-9 9 9 9 9-9z"/>
-              </g>
-            </svg>
-            <div class="art-caption"><span>Notes from the in-between</span><span>Est. 2006 · India</span></div>
-          </div>
+      <div class="hero-art reveal-art">
+        <div class="haveli-folio">
+          <div class="folio-topline"><span>आँगन · THE COURTYARD</span><span>RAJASTHAN / INDIA</span></div>
+          <svg class="haveli-scene" viewBox="0 0 560 650" role="img" aria-labelledby="haveli-title">
+            <title id="haveli-title">An original illustration of a Rajasthani haveli courtyard, with a carved jharokha, stone jali screens and a chhatri pavilion</title>
+            <defs>
+              <pattern id="jali" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M10 1 19 10 10 19 1 10Z" fill="none" stroke="#70452f" stroke-width="1.3"/><circle cx="10" cy="10" r="1.8" fill="#70452f"/></pattern>
+              <clipPath id="court"><path d="M38 600V220Q38 60 280 60t242 160v380Z"/></clipPath>
+            </defs>
+            <rect x="8" y="8" width="544" height="634" fill="#e7d2ad" stroke="#70452f" stroke-width="2"/>
+            <rect x="18" y="18" width="524" height="614" fill="none" stroke="#a87950"/>
+            <g clip-path="url(#court)">
+              <rect x="38" y="60" width="484" height="540" fill="#d69a68"/>
+              <circle cx="438" cy="145" r="39" fill="#f3d9a7"/>
+              <path d="M38 360 160 265l120 83 120-96 122 95v253H38Z" fill="#bd744c"/>
+              <path d="M38 480q120-60 242 0t242 0v120H38Z" fill="#9f5b40"/>
+              <path d="M38 535q120-35 242 0t242 0v65H38Z" fill="#e1b982"/>
+              <path d="M175 335V230q0-80 105-80t105 80v105Z" fill="#8a4b35" stroke="#68412f" stroke-width="3"/>
+              <path d="M196 335V232q0-62 84-62t84 62v103Z" fill="#e8d1aa"/>
+              <path d="M222 335v-99q0-42 58-42t58 42v99Z" fill="#9b593d"/>
+              <path d="M242 335v-96q0-22 38-22t38 22v96Z" fill="#dfb37d"/>
+              <path d="M55 330V220q0-42 48-42t48 42v110Zm356 0V220q0-42 48-42t48 42v110Z" fill="#e8d1aa" stroke="#754b35" stroke-width="3"/>
+              <rect x="72" y="198" width="34" height="120" fill="url(#jali)"/><rect x="428" y="198" width="34" height="120" fill="url(#jali)"/>
+              <path d="M42 338h160v-18H42m316 18h160v-18H358" fill="#8a4b35" stroke="#68412f" stroke-width="2"/>
+              <path d="M62 600V380m436 220V380M62 380h436" fill="none" stroke="#754b35" stroke-width="3"/>
+              <g fill="#596447"><path d="M100 530q-34-50-2-82 30 34 2 82Zm14 16q-2-57 42-69 6 47-42 69Zm-26 8q-40-20-33-60 38 14 33 60Z"/><path d="M465 530q-34-50-2-82 30 34 2 82Zm14 16q-2-57 42-69 6 47-42 69Zm-26 8q-40-20-33-60 38 14 33 60Z"/></g>
+              <path d="M0 575q130-25 260 0t260 0" fill="none" stroke="#f0d9b2" stroke-width="3"/>
+              <g fill="none" stroke="#60402e" stroke-width="2"><path d="M135 115q16-18 32 0-16 12-32 0Zm16-8v-8m-6 8 6-6 6 6M340 95q14-16 28 0-14 10-28 0Zm14-7v-7m-5 7 5-5 5 5"/></g>
+            </g>
+            <path d="M26 608V220Q26 45 280 45t254 175v388" fill="none" stroke="#70452f" stroke-width="5"/>
+            <path d="M36 608V220Q36 56 280 56t244 164v388" fill="none" stroke="#f6e5c6" stroke-width="2"/>
+            <path d="M280 22q17 20 0 38-17-18 0-38Z" fill="#8a4b35"/>
+          </svg>
+          <div class="folio-caption"><span>Stone, shade & stories</span><span>A house around an open sky</span></div>
         </div>
-        <span class="art-side-note">A COURTYARD OF CURIOSITIES</span>
+        <p class="art-side-note">A COURTYARD OF CURIOSITIES</p>
       </div>
       <div class="hero-bottomline"><span>Writing · Collecting · Making sense</span><span>Scroll to explore <i aria-hidden="true">↓</i></span></div>
     </section>
@@ -95,13 +89,13 @@
     <section class="journal-section section-shell section-space" id="journal">
       <div class="section-heading">
         <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> Words, kept close</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> A notebook in progress</p>
           <h2>The <em>journal</em></h2>
         </div>
-        <p class="section-aside">A running collection of things I've been thinking about, learning and noticing.</p>
+        <p class="section-aside">Notes on ideas, learning, and ordinary days.</p>
       </div>
       <div class="journal-toolbar" role="group" aria-label="Filter journal entries">
-        <span class="toolbar-label">Browse by mood</span>
+        <span class="toolbar-label">Browse notes</span>
         <div class="filter-list">
           <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Everything</button>
           <button class="filter-button" type="button" data-filter="thoughts" aria-pressed="false">Thoughts</button>
@@ -111,22 +105,22 @@
       </div>
       <div class="journal-list" id="journal-list">
         <article class="journal-entry" data-category="thoughts">
-          <span class="entry-date">A note to begin with</span>
-          <div class="entry-main"><h3><a href="#hello-note">An unfinished introduction</a></h3><p>Every good place begins somewhere. This one begins with curiosity, a notebook, and the wish to make a little space for thinking.</p></div>
+          <span class="entry-date">01 · First note</span>
+          <div class="entry-main"><h3><a href="#journal">Why I keep a notebook</a></h3><p>I like having somewhere to put a thought before it disappears. This is that place: a record of questions, small discoveries and ideas I want to return to.</p></div>
           <a class="entry-arrow" href="#hello-note" aria-label="Read An unfinished introduction">↗</a>
         </article>
         <article class="journal-entry" data-category="learning">
-          <span class="entry-date">On the learning curve</span>
-          <div class="entry-main"><h3><a href="#learning-note">The joy of not knowing yet</a></h3><p>A small reminder that learning is allowed to be messy, slow, surprising and deeply satisfying.</p></div>
+          <span class="entry-date">02 · Learning</span>
+          <div class="entry-main"><h3><a href="#journal">Learning in the open</a></h3><p>I am interested in the process as much as the answer. These notes collect what I am studying, testing and slowly beginning to understand.</p></div>
           <a class="entry-arrow" href="#learning-note" aria-label="Read The joy of not knowing yet">↗</a>
         </article>
         <article class="journal-entry" data-category="life">
-          <span class="entry-date">A slower afternoon</span>
-          <div class="entry-main"><h3><a href="#afternoon-note">Collecting ordinary moments</a></h3><p>Sunlight on a wall, a conversation that stays with you, a song on repeat. Small things make a life.</p></div>
+          <span class="entry-date">03 · Life</span>
+          <div class="entry-main"><h3><a href="#journal">A record of ordinary days</a></h3><p>A place for the small details that are easy to miss: a conversation, a passing observation, a moment that stays in memory.</p></div>
           <a class="entry-arrow" href="#afternoon-note" aria-label="Read Collecting ordinary moments">↗</a>
         </article>
       </div>
-      <p class="journal-footnote">A living archive. More pages will find their way here.</p>
+      <p class="journal-footnote">These are opening notes. Longer entries will appear here as they are written.</p>
     </section>
 
     <section class="interlude" aria-label="Decorative folk art interlude">
@@ -148,28 +142,28 @@
     <section class="garden-section section-shell section-space" id="garden">
       <div class="section-heading garden-heading">
         <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> Things still growing</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Notes from the courtyard</p>
           <h2>The digital <em>garden</em></h2>
         </div>
-        <p class="section-aside">Not every thought needs to become an article. Some can just grow here.</p>
+        <p class="section-aside">Loose ideas, saved links and questions I have not finished following.</p>
       </div>
       <div class="garden-layout">
         <div class="garden-note garden-note-large">
           <span class="note-corner">✳</span>
-          <span class="note-type">A thought in progress</span>
-          <h3>Make room for<br><em>the unexpected.</em></h3>
-          <p>Follow a question a little further than you planned. That's usually where the interesting things live.</p>
+          <span class="note-type">IN THE MARGINS</span>
+          <h3>Keep a little<br><em>room for wonder.</em></h3>
+          <p>A few ideas are worth keeping nearby, even before they become anything more.</p>
           <span class="note-date">Tended occasionally</span>
         </div>
         <div class="garden-side">
           <article class="garden-note garden-note-small note-sage">
-            <span class="note-type">A tiny reminder</span>
-            <h3>Save the things<br>that make you wonder.</h3>
+            <span class="note-type">TO RETURN TO</span>
+            <h3>Notice what<br>holds your attention.</h3>
             <span class="note-date">Keep / revisit</span>
           </article>
           <article class="garden-note garden-note-small note-clay">
-            <span class="note-type">Currently curious about</span>
-            <h3>Design, stories<br>& the internet.</h3>
+            <span class="note-type">CURRENTLY EXPLORING</span>
+            <h3>Design, technology<br>& the everyday.</h3>
             <span class="note-date">Open-ended</span>
           </article>
         </div>
@@ -195,20 +189,20 @@
         </div>
       </div>
       <div class="about-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> The person behind the pages</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A little about this notebook</p>
         <h2>Hello, I'm <em>Krish.</em></h2>
-        <p class="about-lead">A curious mind with too many tabs open — some in the browser, most in my head.</p>
-        <p>This is my personal space on the internet: part notebook, part scrapbook, part place to share what I'm learning and what catches my attention. I like thoughtful design, technology, stories and the little details that make ordinary things feel special.</p>
-        <p>I'm still figuring out what this space will become. You're welcome to wander around while I do.</p>
+        <p class="about-lead">A student, maker and curious observer — learning by following questions.</p>
+        <p>This is my personal space on the internet: a notebook for learning, writing and collecting things worth a second look. I am drawn to thoughtful design, open technology, stories and the details that make everyday life interesting.</p>
+        <p>It will change as I do. For now, it is simply a place to leave a few pages open.</p>
         <a class="text-link" href="#contact">Let's be internet acquaintances <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <section class="contact-section section-shell" id="contact">
       <div class="contact-ornament" aria-hidden="true">✳</div>
-      <p class="eyebrow"><span class="eyebrow-line"></span> The door is open</p>
-      <h2>Have a thought?<br><em>Send it my way.</em></h2>
-      <p class="contact-copy">A hello, an interesting link, a question, or just a wave from your corner of the internet.</p>
+      <p class="eyebrow"><span class="eyebrow-line"></span> Write me a note</p>
+      <h2>Have something to share?<br><em>Write to me.</em></h2>
+      <p class="contact-copy">A question, a good read, a collaboration idea, or just a hello.</p>
       <div class="contact-links">
         <a class="contact-link" href="mailto:krishnamdev127@gmail.com"><span>Email</span><strong>krishnamdev127@gmail.com</strong><span class="contact-arrow" aria-hidden="true">↗</span></a>
         <a class="contact-link" href="https://www.instagram.com/kr-ndv/" target="_blank" rel="noopener noreferrer"><span>Instagram</span><strong>@kr-ndv</strong><span class="contact-arrow" aria-hidden="true">↗</span></a>
@@ -218,7 +212,7 @@
 
   <footer class="site-footer section-shell">
     <a class="wordmark footer-mark" href="#home">kn<span>.</span></a>
-    <p>Made slowly, with curiosity and a little bit of chai.</p>
+    <p>A small notebook on the wide internet.</p>
     <a class="back-top" href="#home">Back to the beginning ↑</a>
     <span class="copyright">© <span id="year"></span> Krish Namdeo</span>
   </footer>
