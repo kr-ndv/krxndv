@@ -119,6 +119,7 @@ h2 { margin: 0; font-family: var(--serif); font-size: clamp(3.5rem, 6vw, 6.2rem)
 .filter-list { display: flex; gap: 7px; flex-wrap: wrap; }
 .filter-button { border: 1px solid transparent; background: transparent; padding: 7px 13px; cursor: pointer; color: var(--muted); font-size: 10px; transition: all .2s; }
 .filter-button:hover, .filter-button.active { border-color: rgba(145,77,54,.45); color: var(--clay-dark); background: rgba(255,255,255,.22); }
+.journal-entry[hidden] { display: none; }
 .journal-entry { display: grid; grid-template-columns: .72fr 2.1fr 34px; align-items: center; gap: 28px; padding: 30px 4px; border-bottom: 1px solid var(--line); transition: padding .3s, background .3s; }
 .journal-entry:hover { padding-inline: 13px; background: rgba(255,255,255,.16); }
 .entry-date { align-self: start; padding-top: 8px; color: var(--clay); font-family: var(--serif); font-size: 17px; font-style: italic; }
