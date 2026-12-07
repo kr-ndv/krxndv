@@ -327,3 +327,8 @@ body::before{opacity:.06}.paper-grain{display:none}
  .site-footer{grid-template-columns:auto 1fr;gap:12px 16px}.back-top{grid-column:1}.copyright{grid-column:2;text-align:right}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Reveal only when motion is allowed; content remains visible without JavaScript. */
+.will-reveal{opacity:0;transform:translateY(18px);transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1)}
+.will-reveal.is-visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.will-reveal{opacity:1;transform:none}}
